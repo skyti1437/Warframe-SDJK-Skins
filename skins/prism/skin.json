@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "skin_api": 1,
+  "id": "prism",
+  "version": "1.0.0",
+  "title": {
+    "zh": "分色",
+    "en": "Prism",
+    "tc": "分色"
+  },
+  "preset": "深空蓝",
+  "layout": "compact",
+  "icons": [
+    "menu",
+    "void_icons",
+    "factions"
+  ],
+  "colors": {},
+  "components": {
+    "timers": "clocks",
+    "fissures": "routes",
+    "market": "offers",
+    "help": "directory"
+  }
+}

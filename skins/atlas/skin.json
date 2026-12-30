@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "skin_api": 1,
+  "id": "atlas",
+  "version": "1.0.0",
+  "title": {
+    "zh": "星图",
+    "en": "Atlas",
+    "tc": "星圖"
+  },
+  "preset": "星海",
+  "layout": "panels",
+  "icons": [
+    "menu"
+  ],
+  "colors": {},
+  "components": {
+    "timers": "clocks",
+    "fissures": "table",
+    "market": "offers",
+    "help": "directory"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "layout": "ledger",
+  "order": [
+    "summary",
+    "metrics",
+    "editor"
+  ],
+  "view": "loadout-studio"
+}

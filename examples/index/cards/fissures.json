@@ -1,0 +1,72 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "center",
+        "decoration": "rail",
+        "type": "heading"
+      },
+      {
+        "by": "era",
+        "mode": "table",
+        "row": {
+          "children": [
+            {
+              "align": "start",
+              "field": "mission",
+              "style": "body",
+              "tone": "ink",
+              "type": "text",
+              "weight": 4
+            },
+            {
+              "align": "start",
+              "field": "tags",
+              "style": "caption",
+              "tone": "accent",
+              "type": "badge",
+              "weight": 3
+            },
+            {
+              "align": "start",
+              "field": "node",
+              "style": "body",
+              "tone": "ink",
+              "type": "text",
+              "weight": 5
+            },
+            {
+              "align": "start",
+              "field": "planet",
+              "style": "body",
+              "tone": "muted",
+              "type": "text",
+              "weight": 4
+            },
+            {
+              "align": "start",
+              "field": "faction",
+              "style": "body",
+              "tone": "ink",
+              "type": "emblem",
+              "weight": 5
+            },
+            {
+              "align": "end",
+              "field": "remaining",
+              "style": "body",
+              "tone": "accent",
+              "type": "countdown",
+              "weight": 4
+            }
+          ],
+          "gap": 9,
+          "type": "row"
+        },
+        "type": "group"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "fissures"
+}

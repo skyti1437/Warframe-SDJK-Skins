@@ -1,0 +1,10 @@
+{
+  "group_by": "era",
+  "layout": "ledger",
+  "order": [
+    "filters",
+    "results",
+    "watch"
+  ],
+  "view": "fissure-watch"
+}

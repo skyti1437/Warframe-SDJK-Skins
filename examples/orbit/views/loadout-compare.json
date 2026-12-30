@@ -1,0 +1,9 @@
+{
+  "layout": "split",
+  "order": [
+    "summary",
+    "results",
+    "controls"
+  ],
+  "view": "loadout-compare"
+}

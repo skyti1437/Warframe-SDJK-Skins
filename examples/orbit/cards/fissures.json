@@ -1,0 +1,91 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "start",
+        "decoration": "orbit",
+        "type": "heading"
+      },
+      {
+        "fields": [
+          "count",
+          "hard",
+          "storm"
+        ],
+        "type": "stats"
+      },
+      {
+        "by": "planet",
+        "mode": "orbit",
+        "row": {
+          "children": [
+            {
+              "children": [
+                {
+                  "align": "start",
+                  "field": "era",
+                  "style": "body",
+                  "tone": "muted",
+                  "type": "text",
+                  "weight": 3
+                },
+                {
+                  "align": "start",
+                  "field": "mission",
+                  "style": "title",
+                  "tone": "ink",
+                  "type": "text",
+                  "weight": 5
+                },
+                {
+                  "align": "start",
+                  "field": "tags",
+                  "if_present": true,
+                  "style": "body",
+                  "tone": "accent",
+                  "type": "badge",
+                  "weight": 4
+                },
+                {
+                  "align": "end",
+                  "field": "remaining",
+                  "style": "body",
+                  "tone": "accent",
+                  "type": "countdown",
+                  "weight": 4
+                }
+              ],
+              "type": "row"
+            },
+            {
+              "children": [
+                {
+                  "align": "start",
+                  "field": "node",
+                  "style": "body",
+                  "tone": "muted",
+                  "type": "text",
+                  "weight": 3
+                },
+                {
+                  "align": "end",
+                  "field": "faction",
+                  "style": "body",
+                  "tone": "muted",
+                  "type": "emblem",
+                  "weight": 2
+                }
+              ],
+              "type": "row"
+            }
+          ],
+          "gap": 4,
+          "type": "stack"
+        },
+        "type": "group"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "fissures"
+}

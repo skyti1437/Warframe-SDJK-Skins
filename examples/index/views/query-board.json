@@ -1,0 +1,9 @@
+{
+  "layout": "ledger",
+  "order": [
+    "summary",
+    "filters",
+    "results"
+  ],
+  "view": "query-board"
+}

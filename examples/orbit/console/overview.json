@@ -1,0 +1,35 @@
+{
+  "details": [
+    "fresh",
+    "ledger",
+    "comm",
+    "reg"
+  ],
+  "home": [
+    "health",
+    "activity",
+    "shortcuts",
+    "attention"
+  ],
+  "layout": "focus",
+  "navigation": [
+    "overview",
+    "push",
+    "data",
+    "commands",
+    "appearance",
+    "stats",
+    "settings",
+    "maint",
+    "vision",
+    "engine",
+    "about"
+  ],
+  "position": "rail",
+  "shortcuts": [
+    "push",
+    "data",
+    "appearance",
+    "commands"
+  ]
+}

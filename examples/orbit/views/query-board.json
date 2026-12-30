@@ -1,0 +1,9 @@
+{
+  "layout": "split",
+  "order": [
+    "filters",
+    "summary",
+    "results"
+  ],
+  "view": "query-board"
+}

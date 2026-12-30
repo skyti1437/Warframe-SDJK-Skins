@@ -1,0 +1,8 @@
+{
+  "layout": "ledger",
+  "order": [
+    "controls",
+    "plan"
+  ],
+  "view": "expedition"
+}

@@ -1,0 +1,110 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "start",
+        "decoration": "orbit",
+        "type": "heading"
+      },
+      {
+        "fields": [
+          "count",
+          "ingame"
+        ],
+        "type": "stats"
+      },
+      {
+        "mode": "list",
+        "row": {
+          "children": [
+            {
+              "align": "start",
+              "field": "number",
+              "style": "body",
+              "tone": "muted",
+              "type": "text",
+              "weight": 2
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "align": "start",
+                      "field": "seller",
+                      "style": "title",
+                      "tone": "ink",
+                      "type": "text",
+                      "weight": 3
+                    },
+                    {
+                      "align": "end",
+                      "field": "status",
+                      "style": "body",
+                      "tone": "accent",
+                      "type": "text",
+                      "weight": 2
+                    }
+                  ],
+                  "type": "row"
+                },
+                {
+                  "children": [
+                    {
+                      "align": "start",
+                      "field": "details",
+                      "if_present": true,
+                      "style": "caption",
+                      "tone": "ink",
+                      "type": "text",
+                      "weight": 3
+                    },
+                    {
+                      "align": "end",
+                      "field": "reputation",
+                      "style": "caption",
+                      "tone": "muted",
+                      "type": "text",
+                      "weight": 2
+                    }
+                  ],
+                  "type": "row"
+                }
+              ],
+              "gap": 3,
+              "type": "stack",
+              "weight": 12
+            },
+            {
+              "children": [
+                {
+                  "align": "end",
+                  "field": "price",
+                  "style": "title",
+                  "tone": "accent",
+                  "type": "text",
+                  "weight": 1
+                },
+                {
+                  "align": "end",
+                  "field": "quantity",
+                  "style": "body",
+                  "tone": "muted",
+                  "type": "text",
+                  "weight": 1
+                }
+              ],
+              "gap": 3,
+              "type": "stack",
+              "weight": 4
+            }
+          ],
+          "type": "row"
+        },
+        "type": "repeat"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "wm"
+}

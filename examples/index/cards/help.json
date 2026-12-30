@@ -1,0 +1,39 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "center",
+        "decoration": "rail",
+        "type": "heading"
+      },
+      {
+        "by": "section",
+        "mode": "list",
+        "row": {
+          "children": [
+            {
+              "align": "start",
+              "field": "command",
+              "style": "body",
+              "tone": "accent",
+              "type": "text",
+              "weight": 4
+            },
+            {
+              "align": "start",
+              "field": "description",
+              "style": "body",
+              "tone": "ink",
+              "type": "text",
+              "weight": 7
+            }
+          ],
+          "type": "row"
+        },
+        "type": "group"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "help"
+}

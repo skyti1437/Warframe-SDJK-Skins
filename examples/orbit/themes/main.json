@@ -1,0 +1,20 @@
+{
+  "card": "dark",
+  "corners": "cut",
+  "dark": {
+    "accent": "#ECC688",
+    "base": "#091523",
+    "ink": "#EBF3F6",
+    "muted": "#ABC0CE",
+    "surface": "#132637"
+  },
+  "density": "normal",
+  "light": {
+    "accent": "#7B4E1B",
+    "base": "#FAF8F2",
+    "ink": "#202C35",
+    "muted": "#505C64",
+    "surface": "#F1EDE2"
+  },
+  "motion": "brief"
+}

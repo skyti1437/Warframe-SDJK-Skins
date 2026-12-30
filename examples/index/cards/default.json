@@ -1,0 +1,18 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "center",
+        "decoration": "rail",
+        "type": "heading"
+      },
+      {
+        "columns": 1,
+        "style": "index",
+        "type": "body"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "default"
+}

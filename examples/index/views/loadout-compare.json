@@ -1,0 +1,9 @@
+{
+  "layout": "ledger",
+  "order": [
+    "summary",
+    "controls",
+    "results"
+  ],
+  "view": "loadout-compare"
+}

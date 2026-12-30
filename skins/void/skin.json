@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "skin_api": 1,
+  "id": "void",
+  "version": "1.0.0",
+  "title": {
+    "zh": "虚空",
+    "en": "Void",
+    "tc": "虛空"
+  },
+  "preset": "星辉",
+  "layout": "bands",
+  "icons": [
+    "menu",
+    "void_icons",
+    "factions"
+  ],
+  "colors": {},
+  "components": {
+    "timers": "clocks",
+    "fissures": "routes",
+    "market": "offers",
+    "help": "directory"
+  }
+}

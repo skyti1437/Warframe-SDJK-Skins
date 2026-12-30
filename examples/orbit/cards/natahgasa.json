@@ -1,0 +1,53 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "start",
+        "decoration": "orbit",
+        "type": "heading"
+      },
+      {
+        "columns": 2,
+        "mode": "tiles",
+        "row": {
+          "children": [
+            {
+              "align": "start",
+              "field": "offer",
+              "style": "title",
+              "tone": "ink",
+              "type": "text",
+              "weight": 1
+            },
+            {
+              "align": "start",
+              "field": "limit",
+              "if_present": true,
+              "style": "caption",
+              "tone": "accent",
+              "type": "text",
+              "weight": 1
+            },
+            {
+              "type": "rule"
+            },
+            {
+              "align": "start",
+              "field": "costs",
+              "label": true,
+              "style": "body",
+              "tone": "muted",
+              "type": "text",
+              "weight": 1
+            }
+          ],
+          "gap": 6,
+          "type": "stack"
+        },
+        "type": "repeat"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "natahgasa"
+}

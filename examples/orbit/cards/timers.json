@@ -1,0 +1,55 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "start",
+        "decoration": "orbit",
+        "type": "heading"
+      },
+      {
+        "by": "section",
+        "mode": "timeline",
+        "row": {
+          "children": [
+            {
+              "children": [
+                {
+                  "align": "start",
+                  "field": "name",
+                  "style": "title",
+                  "tone": "ink",
+                  "type": "text",
+                  "weight": 1
+                },
+                {
+                  "align": "start",
+                  "field": "phase",
+                  "if_present": true,
+                  "style": "body",
+                  "tone": "muted",
+                  "type": "text",
+                  "weight": 1
+                }
+              ],
+              "gap": 2,
+              "type": "stack",
+              "weight": 7
+            },
+            {
+              "align": "end",
+              "field": "remaining",
+              "style": "body",
+              "tone": "accent",
+              "type": "countdown",
+              "weight": 4
+            }
+          ],
+          "type": "row"
+        },
+        "type": "group"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "timers"
+}

@@ -1,0 +1,47 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "center",
+        "decoration": "rail",
+        "type": "heading"
+      },
+      {
+        "by": "section",
+        "mode": "table",
+        "row": {
+          "children": [
+            {
+              "align": "start",
+              "field": "name",
+              "style": "body",
+              "tone": "ink",
+              "type": "text",
+              "weight": 4
+            },
+            {
+              "align": "start",
+              "field": "phase",
+              "style": "body",
+              "tone": "muted",
+              "type": "text",
+              "weight": 6
+            },
+            {
+              "align": "end",
+              "field": "remaining",
+              "style": "body",
+              "tone": "accent",
+              "type": "countdown",
+              "weight": 4
+            }
+          ],
+          "type": "row"
+        },
+        "type": "group"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "timers"
+}

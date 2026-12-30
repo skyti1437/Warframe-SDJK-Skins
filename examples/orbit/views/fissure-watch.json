@@ -1,0 +1,10 @@
+{
+  "group_by": "planet",
+  "layout": "split",
+  "order": [
+    "results",
+    "filters",
+    "watch"
+  ],
+  "view": "fissure-watch"
+}

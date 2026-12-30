@@ -1,0 +1,78 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "center",
+        "decoration": "rail",
+        "type": "heading"
+      },
+      {
+        "mode": "table",
+        "row": {
+          "children": [
+            {
+              "align": "start",
+              "field": "number",
+              "style": "caption",
+              "tone": "ink",
+              "type": "text",
+              "weight": 2
+            },
+            {
+              "align": "start",
+              "field": "price",
+              "style": "body",
+              "tone": "accent",
+              "type": "text",
+              "weight": 4
+            },
+            {
+              "align": "start",
+              "field": "quantity",
+              "style": "body",
+              "tone": "ink",
+              "type": "text",
+              "weight": 3
+            },
+            {
+              "align": "start",
+              "field": "details",
+              "style": "caption",
+              "tone": "ink",
+              "type": "text",
+              "weight": 4
+            },
+            {
+              "align": "start",
+              "field": "status",
+              "style": "body",
+              "tone": "ink",
+              "type": "text",
+              "weight": 4
+            },
+            {
+              "align": "start",
+              "field": "seller",
+              "style": "body",
+              "tone": "ink",
+              "type": "text",
+              "weight": 6
+            },
+            {
+              "align": "end",
+              "field": "reputation",
+              "style": "body",
+              "tone": "muted",
+              "type": "text",
+              "weight": 3
+            }
+          ],
+          "type": "row"
+        },
+        "type": "repeat"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "wm"
+}

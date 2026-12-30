@@ -1,0 +1,18 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "start",
+        "decoration": "orbit",
+        "type": "heading"
+      },
+      {
+        "columns": 1,
+        "style": "rows",
+        "type": "body"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "default"
+}

@@ -1,0 +1,41 @@
+{
+  "layout": {
+    "children": [
+      {
+        "align": "start",
+        "decoration": "orbit",
+        "type": "heading"
+      },
+      {
+        "by": "section",
+        "columns": 2,
+        "mode": "tiles",
+        "row": {
+          "children": [
+            {
+              "align": "start",
+              "field": "command",
+              "style": "body",
+              "tone": "accent",
+              "type": "text",
+              "weight": 1
+            },
+            {
+              "align": "start",
+              "field": "description",
+              "style": "caption",
+              "tone": "muted",
+              "type": "text",
+              "weight": 1
+            }
+          ],
+          "gap": 6,
+          "type": "stack"
+        },
+        "type": "group"
+      }
+    ],
+    "type": "stack"
+  },
+  "route": "help"
+}

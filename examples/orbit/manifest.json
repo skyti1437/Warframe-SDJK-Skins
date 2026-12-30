@@ -1,0 +1,28 @@
+{
+  "assets": {},
+  "author": "SDJK",
+  "cards": [
+    "fissures",
+    "timers",
+    "wm",
+    "help",
+    "natahgasa",
+    "default"
+  ],
+  "console": true,
+  "id": "orbital-beacon",
+  "license": "GPL-3.0",
+  "name": "轨道信标",
+  "requires": "2.0",
+  "skin_api": 2,
+  "version": "1.0.0",
+  "views": [
+    "fissure-watch",
+    "loadout-compare",
+    "query-board",
+    "player-tools",
+    "collection",
+    "loadout-studio",
+    "expedition"
+  ]
+}

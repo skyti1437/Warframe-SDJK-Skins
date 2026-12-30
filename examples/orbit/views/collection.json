@@ -1,0 +1,9 @@
+{
+  "layout": "split",
+  "order": [
+    "tabs",
+    "summary",
+    "items"
+  ],
+  "view": "collection"
+}
